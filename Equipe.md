@@ -1,5 +1,3 @@
-# Equipe
-<br><br>
 ## Bruno
 <br><br>
 ## Igor
