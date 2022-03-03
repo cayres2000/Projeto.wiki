@@ -15,6 +15,7 @@
 > <br>Envia uma foto do comprovante de residência
 > <br>Foto do comprovante de vistoria (últimos 6 meses)
 > <br>Envia um comprovante de que o carro possui seguro
+> <br>Envia fotos do carro
 * Pode remover a disponibilidade do carro
 * Recebe o pagamento
 * Estabelece quando o carro esta disponível 
