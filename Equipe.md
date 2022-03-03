@@ -7,5 +7,5 @@ Graduando em Ciência da Computação pelo Centro Universitário da Fundação E
 ## Rodrigo de Souza Garcia
 Graduando em Ciência da Computação pelo Centro Universitário da Fundação Educacional Inaciana "Padre Sabóia de Medeiros" (FEI). Em 2021 foi monitor da disciplina de Fundamento de Algoritmos para alunos do 1º ciclo. Atualmente está estagiando na área de Business Intelligence.
 <br><br>
-## Vinicius
+## Vinicius Cayres Gago
 Graduando em Ciência da Computação pelo Centro Universitário da Fundação Educacional Inaciana "Padre Sabóia de Medeiros" (FEI). Técnico em desenvolvimento de Sistemas pela ETEC Lauro Gomes em 2019.
